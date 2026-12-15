@@ -131,7 +131,9 @@
 
 За основу взяты семь сущностей первого этапа. Ссылки между ними показаны в нотации Чена. В центре схемы расположен приём: на него записывают животное, а по его номеру находят назначения и анализы.
 
-![Связи сущностей в нотации Чена](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/main/Project-BD-assets/stage-2-1.png)
+![Связи сущностей в нотации Чена](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Project-BD-assets/stage-2-1.png)
+
+[Открыть пояснение](Project-BD-assets/stage-2-1.md)
 
 Прямоугольник обозначает сущность, ромб — связь. Метки 1 и M показывают стороны «один» и «много». Двойная линия означает обязательное участие, одинарная — необязательное.
 
@@ -139,7 +141,9 @@
 
 Для каждой сущности указаны её свойства. Овал обозначает атрибут, подчёркивание — выбранный ключ. Например, у двух животных может быть одна кличка, но каждому присваивается свой код.
 
-![Атрибуты сущностей](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/main/Project-BD-assets/stage-2-2.png)
+![Атрибуты сущностей](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Project-BD-assets/stage-2-2.png)
+
+[Открыть пояснение](Project-BD-assets/stage-2-2.md)
 
 Логин владельца и название типа приёма также уникальны. Заключение обязательно при завершении приёма. У анализа время взятия материала и результат заполняются по мере выполнения исследования.
 
@@ -244,7 +248,9 @@
 
 ### 4. Схема связей
 
-![Логическая схема девяти таблиц](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/main/Project-BD-assets/stage-3-1.png)
+![Логическая схема девяти таблиц](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Project-BD-assets/stage-3-1.png)
+
+[Открыть пояснение](Project-BD-assets/stage-3-1.md)
 
 1 — ровно одна родительская запись. 0..M — любое число связанных записей, включая ноль.
 
@@ -468,6 +474,8 @@ Fillfactor. Для приёмов и анализов — 90 из-за обно�
 <a id="stage-5"></a>
 
 ## Этап 5. Реализация и проверка базы данных
+
+[Видеодемонстрация с отметками времени](Video.md)
 
 ### 1. Создание схемы
 
@@ -940,23 +948,33 @@ WHERE owner_id = 2 AND animal_id = 1 ORDER BY visit_id;
 
 #### Проверки 1–3
 
-![Проверки 1–3](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/main/Project-BD-assets/stage-5-1.png)
+![Проверки 1–3](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Project-BD-assets/stage-5-1.png)
+
+[Открыть пояснение](Project-BD-assets/stage-5-1.md)
 
 #### Проверки 4–6
 
-![Проверки 4–6](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/main/Project-BD-assets/stage-5-2.png)
+![Проверки 4–6](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Project-BD-assets/stage-5-2.png)
+
+[Открыть пояснение](Project-BD-assets/stage-5-2.md)
 
 #### Проверки 7–9
 
-![Проверки 7–9](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/main/Project-BD-assets/stage-5-3.png)
+![Проверки 7–9](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Project-BD-assets/stage-5-3.png)
+
+[Открыть пояснение](Project-BD-assets/stage-5-3.md)
 
 #### Проверки 10–12
 
-![Проверки 10–12](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/main/Project-BD-assets/stage-5-4.png)
+![Проверки 10–12](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Project-BD-assets/stage-5-4.png)
+
+[Открыть пояснение](Project-BD-assets/stage-5-4.md)
 
 #### Проверки 13–14
 
-![Проверки 13–14](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/main/Project-BD-assets/stage-5-5.png)
+![Проверки 13–14](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Project-BD-assets/stage-5-5.png)
+
+[Открыть пояснение](Project-BD-assets/stage-5-5.md)
 
 ### 5. Производительность и экспорт
 

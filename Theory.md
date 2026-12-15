@@ -355,9 +355,9 @@ SELECT pg_catalog.setval('public.teachers_id_seq', 33, true);
 
 ## PostgreSQL — основы работы и архитектура
 
-[Скачать презентацию PowerPoint, 17 слайдов](Theory-assets/PostgreSQL.pptx?raw=true)
+[Открыть презентацию в Markdown](Theory-assets/PostgreSQL.md)
 
-<img src="Theory-assets/image1.png" width="130" alt="PostgreSQL">
+<img src="https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Theory-assets/image1.png" width="130" alt="PostgreSQL">
 
 ### Как устроена СУБД
 
@@ -376,7 +376,7 @@ PostgreSQL — объектно-реляционная СУБД с открыт�
 
 При десяти прямых подключениях работают один главный процесс, десять обслуживающих процессов и фоновые процессы.
 
-![Процессы PostgreSQL](Theory-assets/image2.png)
+![Процессы PostgreSQL](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Theory-assets/image2.png)
 
 ### Общая и локальная память
 
@@ -386,9 +386,9 @@ PostgreSQL — объектно-реляционная СУБД с открыт�
 - `wal_buffers` хранит записи журнала до записи на диск.
 - Общие служебные структуры содержат сведения о блокировках. В локальной памяти сеанса могут храниться планы запросов и кэш системного каталога.
 
-![Организация памяти PostgreSQL](Theory-assets/image3.png)
+![Общая память PostgreSQL](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Theory-assets/image3.png)
 
-![Работа с памятью сервера](Theory-assets/image4.png)
+![Локальная память процесса](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Theory-assets/image4.png)
 
 ### MVCC и версии строк
 
@@ -407,7 +407,7 @@ WAL (Write-Ahead Logging) — журнал упреждающей записи. 
 3. Во время контрольной точки (checkpoint) сервер записывает изменённые страницы в файлы данных.
 4. После сбоя PostgreSQL использует последнюю завершённую контрольную точку и повторяет необходимые изменения из WAL.
 
-![Запись изменений и контрольная точка](Theory-assets/image5.png)
+![Запись изменений и контрольная точка](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Theory-assets/image5.png)
 
 ### Свойства ACID
 
@@ -432,7 +432,7 @@ ACID объединяет атомарность, согласованность
 
 Объекты одной базы можно распределить по нескольким табличным пространствам. Например, часто используемые индексы разместить на быстром диске, а архивные таблицы — на более медленном.
 
-![Кластер, базы, файлы и страницы](Theory-assets/image6.png)
+![Кластер, базы, файлы и страницы](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Theory-assets/image6.png)
 
 ### Как выполняется SQL-запрос
 
@@ -445,7 +445,7 @@ SELECT * FROM users WHERE age > 20;
 3. **Planner/Optimizer** сравнивает стоимость доступных планов по статистике. Например, выбирает между чтением всей таблицы и поиском по индексу.
 4. **Executor** выполняет план и возвращает строки пользователей старше 20 лет.
 
-![Этапы обработки запроса](Theory-assets/image7.png)
+![Этапы обработки запроса](https://raw.githubusercontent.com/honorkriminal/Baza-dannix/a3961d09f71678446daa827a6989251897f98b27/Theory-assets/image7.png)
 
 ### Расширяемость и типы данных
 
